@@ -1,4 +1,4 @@
-# Slack Last Message Time
+# Slack Last Message Time: Chrome extension for the Slack sidebar
 
 A Chrome extension that shows the date and time of the last message (sent or received) next to every channel, DM and group DM in the Slack web app sidebar.
 
@@ -76,3 +76,9 @@ Open DevTools (F12) on the Slack tab, go to **Console**, and filter by `Slack La
 - Works only in Slack in the browser (`app.slack.com`), not in the Slack desktop app.
 - It relies on Slack's internal web API and page structure, and either can change without notice.
 - Check your workspace's policy on browser extensions before using it on a company Slack.
+
+## About MagnusMinds
+
+Built by [MagnusMinds IT Solution](https://github.com/magnusminds), a software engineering company working with .NET, Azure, AI and cloud technologies.
+
+[JavaScript development](https://www.magnusminds.net/javascript-development) · [Contact us](https://www.magnusminds.net/contact-us)
