@@ -12,6 +12,15 @@ Direct messages
   Kumar                  Sep 23
 ```
 
+## Features
+
+- Last-message time beside channels, DMs and group DMs
+- Four formats: Smart, Full, Compact and Relative
+- Full date and time on hover
+- On/off switch in the toolbar popup
+- Refreshes every 30 seconds and when the tab regains focus
+- No sign-in or setup; data goes only to Slack
+
 ## Install
 
 1. Clone or download this repository.
@@ -81,4 +90,4 @@ Open DevTools (F12) on the Slack tab, go to **Console**, and filter by `Slack La
 
 Built by [MagnusMinds IT Solution](https://github.com/magnusminds), a software engineering company working with .NET, Azure, AI and cloud technologies.
 
-[JavaScript development](https://www.magnusminds.net/javascript-development) · [Contact us](https://www.magnusminds.net/contact-us)
+[JavaScript development](https://www.magnusminds.net/javascript-development) · [Case studies](https://www.magnusminds.net/case-studies) · [Contact us](https://www.magnusminds.net/contact-us)
